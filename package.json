@@ -1,0 +1,22 @@
+{
+  "name": "api-express-basica",
+  "version": "1.0.0",
+  "description": "API REST básica con Express",
+  "main": "servidor-express.js",
+  "scripts": {
+    "start": "node servidor-express.js",
+    "dev": "nodemon servidor-express.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "joi": "^17.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
